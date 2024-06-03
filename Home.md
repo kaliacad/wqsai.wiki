@@ -32,6 +32,17 @@ L'application Wikidata enrichie par l'intelligence artificielle peut être utili
 Éducation et formation: L'application peut être utilisée à des fins d'éducation et de formation pour enseigner aux étudiants comment utiliser Wikidata et explorer les données du monde réel.
 Développement d'applications: L'API de l'application peut être intégrée à d'autres applications pour fournir des fonctionnalités d'accès et d'analyse de données Wikidata.
 
+# Ressources
+
+* [Lien Github](https://github.com/orgs/kaliacad/projects/6/views/1#)
+* [Communica](https://comunica.dev/docs/query/getting_started/query_cli/)
+* [NPM](https://www.npmjs.com/package/@comunica/query-sparql-solid)
+* [Gemini API](https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=node#set-up-project)
+* [Chat GPT API](https://platform.openai.com/)
+* [Split design](https://split.js.org/)
+
+# Difficultés rencontrées
+
 # Conclusion
 
 L'application Wikidata enrichie par l'intelligence artificielle offre un moyen puissant et intuitif d'accéder et d'explorer les vastes ressources de connaissances de Wikidata. En combinant les fonctionnalités de Wikidata avec l'intelligence artificielle, l'application permet à un public plus large de bénéficier des avantages de Wikidata et de contribuer à la croissance de sa base de connaissances.
