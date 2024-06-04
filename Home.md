@@ -35,10 +35,11 @@ Développement d'applications: L'API de l'application peut être intégrée à d
 # Ressources
 
 * [Lien Github](https://github.com/orgs/kaliacad/projects/6/views/1#)
+* [Lien de la documentation de l'API de Chat GPT](https://platform.openai.com/docs/api-reference)
+* [Création d'une clé de l'API de Chat GPT](https://platform.openai.com/docs/api-reference/authentication)
 * [Communica](https://comunica.dev/docs/query/getting_started/query_cli/)
 * [NPM](https://www.npmjs.com/package/@comunica/query-sparql-solid)
 * [Gemini API](https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=node#set-up-project)
-* [Chat GPT API](https://platform.openai.com/)
 * [Split design](https://split.js.org/)
 
 # Difficultés rencontrées
